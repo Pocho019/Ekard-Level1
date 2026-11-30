@@ -22,7 +22,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 252808641991755257, guid: f1d8f92911670ec4080edd43fd529597, type: 3}
       propertyPath: m_Intensity
-      value: 1.5
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 3879417595842830028, guid: f1d8f92911670ec4080edd43fd529597, type: 3}
       propertyPath: m_Name
@@ -82,7 +82,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9032383791960869765, guid: f1d8f92911670ec4080edd43fd529597, type: 3}
       propertyPath: m_Intensity
-      value: 18
+      value: 44
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

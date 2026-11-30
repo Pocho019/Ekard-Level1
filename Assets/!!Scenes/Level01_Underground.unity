@@ -17,10 +17,10 @@ RenderSettings:
   m_Fog: 1
   m_FogColor: {r: 0.02, g: 0.025, b: 0.035, a: 1}
   m_FogMode: 3
-  m_FogDensity: 0.045
+  m_FogDensity: 0.015
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
-  m_AmbientSkyColor: {r: 0.03, g: 0.04, b: 0.055, a: 1}
+  m_AmbientSkyColor: {r: 0.11, g: 0.135, b: 0.175, a: 1}
   m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
   m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
   m_AmbientIntensity: 1
@@ -35,7 +35,7 @@ RenderSettings:
   m_DefaultReflectionMode: 1
   m_DefaultReflectionResolution: 128
   m_ReflectionBounces: 1
-  m_ReflectionIntensity: 0.45
+  m_ReflectionIntensity: 0.65
   m_CustomReflection: {fileID: 8900000, guid: b7096f4fbddd4669b4180b03fa485d23, type: 3}
   m_Sun: {fileID: 0}
   m_UseRadianceAmbientProbe: 0
@@ -13488,7 +13488,7 @@ Camera:
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
-  field of view: 50
+  field of view: 32
   orthographic: 0
   orthographic size: 5
   m_Depth: 0
@@ -13514,13 +13514,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1715320227}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.070591, y: 0.085772984, z: -0.0060926233, w: 0.9937922}
-  m_LocalPosition: {x: 2, y: 2.15, z: 20.6}
+  m_LocalRotation: {x: 0.3583679, y: 0, z: 0, w: 0.9335804}
+  m_LocalPosition: {x: 3.2, y: 10.5, z: 16}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 42, y: 0, z: 0}
 --- !u!1 &1719897341
 GameObject:
   m_ObjectHideFlags: 0
