@@ -3,7 +3,17 @@ guid: 673d6dc9301c66d4f867e54b5d146d81
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: security_camera_02
+    second: {fileID: 2100000, guid: 3e4f92b67480418cab912937128545bd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: security_camera_02_glass
+    second: {fileID: 2100000, guid: 333691e87e2e495a80691e97445a085c, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

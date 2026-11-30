@@ -3,7 +3,12 @@ guid: 961a026d4f5627e4dbee2e18d785b87d
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: dartboard
+    second: {fileID: 2100000, guid: 302962c2a2d04c1eac6a69b283b9e3ce, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

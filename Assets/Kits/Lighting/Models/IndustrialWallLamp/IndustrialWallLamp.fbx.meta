@@ -3,7 +3,17 @@ guid: b6ef4c422b9b8694ca095c36d0721b0e
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: industrial_wall_lamp
+    second: {fileID: 2100000, guid: c66a4c44141140cb91f8fa722ef9c030, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: industrial_wall_lamp_glass
+    second: {fileID: 2100000, guid: 0ebb65b064e64da685511b0c1110f330, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

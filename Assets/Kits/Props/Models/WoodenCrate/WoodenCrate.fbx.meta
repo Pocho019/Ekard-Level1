@@ -3,7 +3,12 @@ guid: 37c7ea8640254024a8e6921e75db23df
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wooden_crate_01
+    second: {fileID: 2100000, guid: 888e1f4caa274b0daba95d38b457a3c0, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

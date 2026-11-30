@@ -3,7 +3,17 @@ guid: 2dc6a35477062ef409b5845bf4cf0340
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: modular_chainlink_fence_posts
+    second: {fileID: 2100000, guid: 9117fadc745c4a70be9d5e0dbb4b6c80, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: modular_chainlink_fence_wire
+    second: {fileID: 2100000, guid: 0615b5fb88f640c08ec6cb9cc38bfc0c, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

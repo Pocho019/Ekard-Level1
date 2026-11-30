@@ -3,7 +3,17 @@ guid: bc11d5819deee5041899222fc5691f0f
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: street_rat
+    second: {fileID: 2100000, guid: a83a051cb2f74286ab84148537e6b759, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: street_rat_hair
+    second: {fileID: 2100000, guid: a83a051cb2f74286ab84148537e6b759, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

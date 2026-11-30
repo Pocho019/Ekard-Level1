@@ -3,7 +3,12 @@ guid: cac68043a64b04940a0ee6ebeadb79cb
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: multi_cleaner_5_litre
+    second: {fileID: 2100000, guid: 99e0a6d98d464f33bdb7e72cea74b2d2, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

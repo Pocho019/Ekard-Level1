@@ -3,7 +3,12 @@ guid: 158e7519a3268c74495a54dea8fd7193
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: plastic_crate_03
+    second: {fileID: 2100000, guid: 596b24c83bc745c48801006e66314154, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

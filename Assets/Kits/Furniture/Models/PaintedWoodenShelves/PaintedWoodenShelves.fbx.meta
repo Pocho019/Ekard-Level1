@@ -3,7 +3,12 @@ guid: e511c2ae59b25ea4e9edf0f02c07aebe
 ModelImporter:
   serializedVersion: 24600
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: painted_wooden_shelves
+    second: {fileID: 2100000, guid: 9dc9e83841414586851b69c4874e34ca, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
